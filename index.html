@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 适配移动端 -->
+  <title>小明的个人主页</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f8f9fa;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+
+    h1 {
+      color: #2c3e50;
+      text-align: center;
+      margin: 20px 0 15px;
+      font-size: 2.2rem;
+    }
+
+    h2 {
+      color: #34495e;
+      margin: 30px 0 15px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #3498db;
+    }
+
+    img {
+      display: block;
+      margin: 15px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    p {
+      margin: 10px 0;
+      font-size: 1rem;
+    }
+    ul, ol {
+      margin: 10px 0 10px 40px;
+    }
+
+    li {
+      margin: 8px 0;
+    }
+
+
+    a {
+      color: #3498db;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #2980b9;
+      text-decoration: underline;
+    }
+
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+      background-color: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    th, td {
+      padding: 12px 15px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #3498db;
+      color: #fff;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f2f9ff;
+    }
+
+    form {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      margin: 15px 0;
+    }
+
+    input[type="text"], textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0 15px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+
+    input[type="text"]:focus, textarea:focus {
+      outline: none;
+      border-color: #3498db;
+      box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button {
+      background-color: #3498db;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 4px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #2980b9;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #ddd;
+      margin: 25px 0;
+    }
+
+
+    footer {
+      text-align: center;
+      color: #777;
+      font-size: 0.9rem;
+      margin-top: 30px;
+    }
+    strong {
+      color: black;
+    }
+  </style>
+</head>
+<body>
+<h1>欢迎来到小明的个人主页</h1>
+<hr>
+<h2>关于我</h2>
+<img src="benr.jpg" alt="霍建华" width="200">
+<p>大家好！我叫<strong>小明</strong>，今年20岁，是一名计算机专业的大学生。<br>我喜欢编程、阅读和打篮球。我的座右铭是：<em>"学无止境，每天进步一点点。"</em></p>
+
+<h2>我的技能</h2>
+<ul>
+  <li>HTML网页制作</li>
+  <li>Python编程</li>
+  <li>Office办公软件</li>
+  <li>摄影与修图</li>
+</ul>
+
+<h2>我的学习计划</h2>
+<ol>
+  <li>学习HTML基础</li>
+  <li>学习CSS样式</li>
+  <li>学习JavaScript交互</li>
+  <li>完成一个完整的网站项目</li>
+</ol>
+
+<h2>我喜欢的网站</h2>
+<p>以下是我经常访问的一些网站：</p>
+<ul>
+  <li><a href="https://www.baidu.com/">百度</a> - 搜索引擎 </li>
+  <li><a href="https://www.bilibili.com/">哔哩哔哩</a> - 学习视频 </li>
+  <li><a href="https://github.com/">GitHub</a> - 代码托管 </li>
+</ul>
+
+<h2>联系我</h2>
+<table border="1">
+  <tr>
+    <th><strong>联系方式</strong></th>
+    <th><strong>内容</strong></th>
+  </tr>
+  <tr>
+    <td>邮箱</td>
+    <td>xiaoming@example.com</td>
+  </tr>
+  <tr>
+    <td>电话</td>
+    <td>138-0000-0000</td>
+  </tr>
+  <tr>
+    <td>地址</td>
+    <td>中国北京市</td>
+  </tr>
+</table>
+
+<h2>给我留言</h2>
+<form>
+  <p>
+    <label>你的名字：</label>
+    <br><input type="text">
+  </p>
+  <p>
+    <label>你的邮箱：</label>
+    <br><input type="text" name="name">
+  </p>
+  <p>
+    <label>留言内容：</label>
+    <br><textarea name="message" rows="4" cols="40"></textarea>
+  </p>
+  <p>
+    <button type="submit">提交留言</button>
+  </p>
+</form>
+
+<hr>
+<footer>版权所有 © 2025 小明 | 最后更新：2025年1月</footer>
+</body>
+</html>
